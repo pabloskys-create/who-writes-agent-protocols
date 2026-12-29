@@ -1,0 +1,225 @@
+campo,patron,region
+#,La region de una empresa es la sede de su matriz. La primera regla que encaja gana.,
+empresa,anthropic,EE. UU.
+empresa,anthropics,EE. UU.
+empresa,github,EE. UU.
+empresa,aws,EE. UU.
+empresa,amazon web services,EE. UU.
+empresa,vercel,EE. UU.
+empresa,google,EE. UU.
+empresa,nordstrom,EE. UU.
+empresa,bloomberg,EE. UU.
+empresa,microsoft,EE. UU.
+empresa,stacklok,EE. UU.
+empresa,futurescale,EE. UU.
+empresa,netflix,EE. UU.
+empresa,apollo graphql,EE. UU.
+empresa,stytch,EE. UU.
+empresa,openai,EE. UU.
+empresa,ibm,EE. UU.
+empresa,red hat,EE. UU.
+empresa,cisco,EE. UU.
+empresa,salesforcedevs,EE. UU.
+empresa,salesforce,EE. UU.
+empresa,okta,EE. UU.
+empresa,datadog,EE. UU.
+empresa,notion,EE. UU.
+empresa,brave,EE. UU.
+empresa,descope,EE. UU.
+empresa,oracle,EE. UU.
+empresa,broadcom,EE. UU.
+empresa,spring-io,EE. UU.
+empresa,apple,EE. UU.
+empresa,zscaler,EE. UU.
+empresa,posthog,EE. UU.
+empresa,arcade ai,EE. UU.
+empresa,runbear,EE. UU.
+empresa,glama,EE. UU.
+empresa,automattic,EE. UU.
+empresa,3pillar global,EE. UU.
+empresa,university of washington,EE. UU.
+empresa,university of michigan,EE. UU.
+empresa,bny,EE. UU.
+empresa,block,EE. UU.
+empresa,cloudflare,EE. UU.
+empresa,saxobankint,UE
+empresa,shopware,UE
+empresa,insa lyon,UE
+empresa,apify,UE
+empresa,sap,UE
+empresa,nokia,UE
+empresa,ericsson,UE
+empresa,jetbrains,UE
+empresa,adyen,UE
+empresa,orange,UE
+empresa,deutsche telekom,UE
+empresa,telefonica,UE
+empresa,beyonk,Reino Unido
+empresa,macpaw,Europa no UE
+empresa,cryptokri,Europa no UE
+empresa,bytedance,China
+empresa,baidu,China
+empresa,ant financial,China
+empresa,nanjing university,China
+empresa,beijing university,China
+empresa,huawei,China
+empresa,alibaba,China
+empresa,china mobile,China
+empresa,tencent,China
+empresa,shopify,Otros
+empresa,esm,Otros
+empresa,wso2,Otros
+empresa,ably,Otros
+empresa,cyberstormdotmu,Otros
+dominio,anthropic.com,EE. UU.
+dominio,github.com,EE. UU.
+dominio,microsoft.com,EE. UU.
+dominio,google.com,EE. UU.
+dominio,amazon.com,EE. UU.
+dominio,cisco.com,EE. UU.
+dominio,openai.com,EE. UU.
+dominio,block.xyz,EE. UU.
+dominio,squareup.com,EE. UU.
+dominio,cloudflare.com,EE. UU.
+dominio,salesforce.com,EE. UU.
+dominio,ibm.com,EE. UU.
+dominio,redhat.com,EE. UU.
+dominio,bloomberg.net,EE. UU.
+dominio,twilio.com,EE. UU.
+dominio,rapid7.com,EE. UU.
+dominio,tetrate.io,EE. UU.
+dominio,stacklok.com,EE. UU.
+dominio,oracle.com,EE. UU.
+dominio,broadcom.com,EE. UU.
+dominio,umich.edu,EE. UU.
+dominio,shopware.com,UE
+dominio,madrid.es,UE
+dominio,sap.com,UE
+dominio,nokia.com,UE
+dominio,ericsson.com,UE
+dominio,jetbrains.com,UE
+dominio,adyen.com,UE
+dominio,orange.com,UE
+dominio,telekom.de,UE
+dominio,telefonica.com,UE
+dominio,moltrust.ch,Europa no UE
+dominio,huawei.com,China
+dominio,alibaba-inc.com,China
+dominio,chinamobile.com,China
+dominio,tencent.com,China
+dominio,bytedance.com,China
+ubicacion,switzerland / france,sin clasificar
+ubicacion,cambridge // chromium,sin clasificar
+ubicacion,warsaw,UE
+ubicacion,warszawa,UE
+ubicacion,poland,UE
+ubicacion,krakow,UE
+ubicacion,pl,UE
+ubicacion,paris,UE
+ubicacion,france,UE
+ubicacion,montpellier,UE
+ubicacion,nice,UE
+ubicacion,lyon,UE
+ubicacion,amsterdam,UE
+ubicacion,netherlands,UE
+ubicacion,copenhagen,UE
+ubicacion,denmark,UE
+ubicacion,berlin,UE
+ubicacion,munich,UE
+ubicacion,germany,UE
+ubicacion,deutschland,UE
+ubicacion,croatia,UE
+ubicacion,campobasso,UE
+ubicacion,italy,UE
+ubicacion,spain,UE
+ubicacion,madrid,UE
+ubicacion,barcelona,UE
+ubicacion,tallinn,UE
+ubicacion,estonia,UE
+ubicacion,helsinki,UE
+ubicacion,finland,UE
+ubicacion,sweden,UE
+ubicacion,stockholm,UE
+ubicacion,belgium,UE
+ubicacion,ireland,UE
+ubicacion,dublin,UE
+ubicacion,austria,UE
+ubicacion,vienna,UE
+ubicacion,portugal,UE
+ubicacion,czech,UE
+ubicacion,prague,UE
+ubicacion,greece,UE
+ubicacion,romania,UE
+ubicacion,bulgaria,UE
+ubicacion,hungary,UE
+ubicacion,latvia,UE
+ubicacion,lithuania,UE
+ubicacion,slovenia,UE
+ubicacion,slovakia,UE
+ubicacion,luxembourg,UE
+ubicacion,cyprus,UE
+ubicacion,malta,UE
+ubicacion,london,Reino Unido
+ubicacion,united kingdom,Reino Unido
+ubicacion,uk,Reino Unido
+ubicacion,england,Reino Unido
+ubicacion,scotland,Reino Unido
+ubicacion,belfast,Reino Unido
+ubicacion,switzerland,Europa no UE
+ubicacion,zurich,Europa no UE
+ubicacion,norway,Europa no UE
+ubicacion,serbia,Europa no UE
+ubicacion,ukraine,Europa no UE
+ubicacion,seattle,EE. UU.
+ubicacion,wa,EE. UU.
+ubicacion,az,EE. UU.
+ubicacion,bay area,EE. UU.
+ubicacion,boulder,EE. UU.
+ubicacion,united states,EE. UU.
+ubicacion,connecticut,EE. UU.
+ubicacion,san francisco,EE. UU.
+ubicacion,ca,EE. UU.
+ubicacion,new york,EE. UU.
+ubicacion,nyc,EE. UU.
+ubicacion,boston,EE. UU.
+ubicacion,kirkland,EE. UU.
+ubicacion,austin,EE. UU.
+ubicacion,tennesse,EE. UU.
+ubicacion,kentucky,EE. UU.
+ubicacion,usa,EE. UU.
+ubicacion,delaware,EE. UU.
+ubicacion,miami,EE. UU.
+ubicacion,pensacola,EE. UU.
+ubicacion,portland,EE. UU.
+ubicacion,atl,EE. UU.
+ubicacion,california,EE. UU.
+ubicacion,"cambridge, ma",EE. UU.
+ubicacion,texas,EE. UU.
+ubicacion,china,China
+ubicacion,beijing,China
+ubicacion,shanghai,China
+ubicacion,shenzhen,China
+ubicacion,hangzhou,China
+ubicacion,canton,China
+ubicacion,chengdu,China
+ubicacion,suzhou,China
+ubicacion,changsha,China
+ubicacion,japan,Otros
+ubicacion,tokyo,Otros
+ubicacion,canada,Otros
+ubicacion,toronto,Otros
+ubicacion,montréal,Otros
+ubicacion,montreal,Otros
+ubicacion,vancouver,Otros
+ubicacion,australia,Otros
+ubicacion,india,Otros
+ubicacion,gujarat,Otros
+ubicacion,pune,Otros
+ubicacion,kolkata,Otros
+ubicacion,mauritius,Otros
+ubicacion,argentina,Otros
+ubicacion,israel,Otros
+ubicacion,uae,Otros
+ubicacion,brazil,Otros
+ubicacion,sri lanka,Otros
+ubicacion,korea,Otros
